@@ -17,3 +17,4 @@
 | 13 | Test restores | Not done |
 | 14 | Reject TLS handshakes for unknown hostnames (nginx default server) | Done |
 | 15 | Configure hosting provider firewall and network rules (allow 22, 80, 443; block the rest) | Not done |
+| 15 | Security List attached to the default subnet > Ingress: SSH (TCP 22) from anywhere, and ICMP for path discovery. > Egress: all traffic to anywhere. | Done |
